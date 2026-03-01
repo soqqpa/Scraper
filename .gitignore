@@ -1,0 +1,28 @@
+# Data Files
+snbt_master_dataset.csv
+all_school_achievements.csv
+snbt_prodi_provincial_data.csv
+snbt_data_full.csv
+*.csv
+
+# Logs & Debugging
+scraper_crash.log
+test_search_result.png
+prodi_detail_preview.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
